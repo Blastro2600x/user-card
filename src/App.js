@@ -1,23 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import UserCard from "./UserCard";
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <h1>User Profiles</h1>
+
+      <div className="card-container">
+        <UserCard
+          name="Aarav Mehta"
+          profession="Software Engineer"
+          location="Bangalore, India"
+        />
+
+        <UserCard
+          name="Sophia Williams"
+          profession="UI/UX Designer"
+          location="New York, USA"
+        />
+
+        <UserCard
+          name="Liam Chen"
+          profession="Data Analyst"
+          location="Singapore"
+        />
+      </div>
     </div>
   );
 }
